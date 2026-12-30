@@ -34,11 +34,3 @@ balanced, deterministic, and follows card ID order:
 ```powershell
 python main.py pdf cards.json --colors "#e9c46a" "#f4a261" "#e76f51" "#2a9d8f" "#264653"
 ```
-
-## Suggested GitHub files
-
-Include `main.py`, `csv_to_json.py`, `create_links.py`, `create_cards.py`,
-`data.template.csv`, `environment.yaml`, `.gitignore`, this flow overview, and
-the `tests/` directory. Do not publish `data.csv` or generated `cards.json`;
-they contain friends' submitted content. Generated PDFs, QR codes, and the old
-one-off song batch files are also not required for running the project.
