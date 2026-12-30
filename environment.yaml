@@ -1,0 +1,6 @@
+name: friend-hitster
+channels:
+  - conda-forge
+dependencies:
+  - python
+  - reportlab
