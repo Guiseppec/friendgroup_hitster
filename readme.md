@@ -46,8 +46,8 @@ laptop that is blocked by Wi-Fi isolation or firewall settings.
 Create the printable PDF with
 `python main.py pdf cards.json --columns 3 --output cards-3-across.pdf` or
 `python main.py pdf cards.json --columns 4 --output cards-4-across.pdf`.
-Both layouts use four card rows: three across fits 12 cards per A4 page, while
-four across fits 16. The back shows the date and `Type: clue`; the text is
+Both layouts use three card rows: three across fits 9 cards per A4 page, while
+four across fits 12. The back shows the date and `Type: clue`; the text is
 rotated so it reads upright after folding. Print single-sided at 100%, cut
 around each card, then fold on the center guide with cardboard between the
 panels. The PDF uses the same default port and detected Wi-Fi address as the
